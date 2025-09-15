@@ -1,0 +1,16 @@
+{
+  "Grace": {
+    "age": 50,
+    "scores": {
+      "english": 80,
+      "maths": 90
+    }
+  },
+  "idunnu": {
+    "age": 16,
+    "scores": {
+      "english": 85,
+      "maths": 95
+    }
+  }
+}
